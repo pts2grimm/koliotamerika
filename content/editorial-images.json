@@ -108,5 +108,15 @@
     "caption": "Авторска схема, създадена с помощта на AI; илюстрира възможни етапи, а не реален лот, интерфейс на Copart или конкретен краен срок.",
     "createdAt": "2026-11-04",
     "provenance": "Original AI-assisted editorial diagram drawn programmatically for Коли от Америка on 2026-11-04; no third-party images, logos, auction screenshots or real vehicle identifiers."
+  },
+  {
+    "slug": "dot-data-gumi-kola-ot-sasht",
+    "src": "/images/editorial/tire-date-code.png",
+    "alt": "Авторска схема за разчитане на примерен код 3422 върху гума: 34-та седмица на 2022 година.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска схема, създадена с помощта на AI. Кодът 3422 е условен пример, а не снимка или оценка на реална гума.",
+    "createdAt": "2026-11-30",
+    "provenance": "Original AI-assisted editorial diagram drawn programmatically for Koli ot Amerika on 2026-11-30. Original geometric shapes and bitmap lettering; no third-party photos, logos or reference images. Date code 3422 is an illustrative example, not a real tire inspection."
   }
 ]
