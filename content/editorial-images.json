@@ -108,5 +108,115 @@
     "caption": "Авторска схема, създадена с помощта на AI; илюстрира възможни етапи, а не реален лот, интерфейс на Copart или конкретен краен срок.",
     "createdAt": "2026-11-04",
     "provenance": "Original AI-assisted editorial diagram drawn programmatically for Коли от Америка on 2026-11-04; no third-party images, logos, auction screenshots or real vehicle identifiers."
+  },
+  {
+    "slug": "ford-2024-sasht-garanciya-bulgaria",
+    "src": "/images/editorial/ford-warranty-check.png",
+    "alt": "Авторска схема с автомобил от САЩ, проверка на документ по VIN и щит с въпросителен знак за гаранционното покритие в България.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска схема, създадена с помощта на AI; не показва реален Ford, клиентски автомобил, официален документ или потвърдено гаранционно покритие.",
+    "createdAt": "2026-11-06",
+    "provenance": "Original AI-assisted editorial diagram drawn programmatically for Коли от Америка on 2026-11-06; no third-party images, logos, real VINs or official warranty forms."
+  },
+  {
+    "slug": "benzin-aki-ron-kola-ot-sasht",
+    "src": "/images/editorial/fuel-octane-check.png",
+    "alt": "Авторска схема на американска бензинова колонка с AKI и технически данни с RON и MON, свързани чрез формулата за средна стойност.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска схема, създадена с помощта на AI; обяснява AKI, RON и MON, без да представя реална колонка, горивен продукт или препоръка за конкретен автомобил.",
+    "createdAt": "2026-11-09",
+    "provenance": "Original AI-assisted editorial diagram drawn programmatically for Коли от Америка on 2026-11-09; no third-party photographs, logos, product labels or vehicle identifiers."
+  },
+  {
+    "slug": "mpg-v-litri-na-100-km-sasht-kanada",
+    "src": "/images/editorial/mpg-conversion.png",
+    "alt": "Авторска схема: 30 MPG с американски галон са около 7,8 л/100 км, а 30 MPG с имперски галон — около 9,4 л/100 км.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска схема, създадена с помощта на AI. Стойностите са закръглени математически примери, а не измерен разход на реални автомобили.",
+    "createdAt": "2026-11-11",
+    "provenance": "Original AI-assisted editorial comparison drawn programmatically for Коли от Америка on 2026-11-11. Values calculated from NRCan conversion factors; no third-party images, logos, official label reproductions or vehicle identifiers."
+  },
+  {
+    "slug": "honda-acura-eps-akciya-kormilno-upravlenie",
+    "src": "/images/editorial/honda-acura-eps-recall.png",
+    "alt": "Оригинална схема за акция 26V721: проверка по VIN, кормилно управление EPS и софтуерна корекция.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Оригинална концептуална AI илюстрация. Не показва реален автомобил, официален документ или сервизен екран.",
+    "createdAt": "2026-11-13",
+    "provenance": "Original illustration created programmatically with AI assistance for Koli ot Amerika on 2026-11-13. Geometric VIN card, steering wheel and software module; no external assets, photographs, logos or actual VINs."
+  },
+  {
+    "slug": "ford-window-sticker-proverka-oborudvane",
+    "src": "/images/editorial/ford-window-sticker-equipment.png",
+    "alt": "Авторска схема за сравняване на VIN и списък с оборудване с конкретния автомобил преди покупка.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Оригинална концептуална AI илюстрация. Не показва реален Ford, официален window sticker или резултат от технически оглед.",
+    "createdAt": "2026-11-16",
+    "provenance": "Original AI-assisted illustration drawn programmatically for Коли от Америка on 2026-11-16. Geometric equipment checklist and generic car; no third-party images, logos, official label layout or actual VIN."
+  },
+  {
+    "slug": "tesla-model-3-battery-health-proverka",
+    "src": "/images/editorial/tesla-battery-health.png",
+    "alt": "Концептуална илюстрация на електромобил и три отделни символа за оставащ заряд, прогнозен пробег и проверка на батерията.",
+    "width": 1536,
+    "height": 1024,
+    "caption": "Оригинална AI илюстрация; не показва реален клиентски автомобил, интерфейс на Tesla или действителен резултат от тест.",
+    "createdAt": "2026-11-18",
+    "provenance": "Original AI-generated editorial illustration created for Коли от Америка on 2026-11-18; no third-party reference images, logos, real VINs or copied manufacturer interface. Conceptual charge, range and battery-evaluation symbols."
+  },
+  {
+    "slug": "manheim-sredata-noemvri-2026",
+    "src": "/images/editorial/manheim-sredata-noemvri.png",
+    "alt": "Концептуална графична илюстрация с три автомобила, лист и лупа за сравняване на пазарна информация",
+    "width": 1200,
+    "height": 800,
+    "caption": "Оригинална AI илюстрация, създадена програмно. Не представя реални лотове, документи или графика с данни на Manheim.",
+    "createdAt": "2026-11-20",
+    "provenance": "Original programmatic illustration created by the AI assistant for Koli ot Amerika on 2026-11-20. Rasterized original geometric shapes, no third-party photos, logos, reference images or reproduced data charts."
+  },
+  {
+    "slug": "lemon-law-buyback-kola-kalifornia",
+    "src": "/images/editorial/lemon-buyback-documents.png",
+    "alt": "Концептуална илюстрация на автомобил с обратна стрелка, документ, лупа и инструмент за проверка на ремонта",
+    "width": 1200,
+    "height": 800,
+    "caption": "Оригинална AI илюстрация, създадена програмно. Не показва реален автомобил, официален документ или извършена проверка.",
+    "createdAt": "2026-11-23",
+    "provenance": "Original programmatic illustration created by the AI assistant for Koli ot Amerika on 2026-11-23. Original geometric shapes; no third-party images, reference photos, logos or official forms."
+  },
+  {
+    "slug": "bagazh-chasti-kola-morski-prevoz",
+    "src": "/images/editorial/baggage-car-shipping.png",
+    "alt": "Концептуална илюстрация на автомобил, отделно поставени куфар и кашон, кораб и документ за превоза.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Оригинална AI илюстрация, създадена програмно. Не показва реален автомобил, пратка или документ на превозвач.",
+    "createdAt": "2026-11-25",
+    "provenance": "Original programmatic illustration created by the AI assistant for Koli ot Amerika on 2026-11-25. Original geometric shapes; no third-party photos, logos, reference images or reproduced carrier documents."
+  },
+  {
+    "slug": "nhtsa-aeb-predlozhenie-srok-2031",
+    "src": "/images/editorial/aeb-proposed-timeline.png",
+    "alt": "Авторска схема на два автомобила и AEB, с обозначено предложение за преместване на основния срок от 2029 към 2031 година.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Оригинална AI схема, създадена програмно. Показва предложена промяна на основния срок; не е реален тест на автомобил или окончателно приета дата.",
+    "createdAt": "2026-11-27",
+    "provenance": "Original AI-assisted editorial diagram drawn programmatically for Koli ot Amerika on 2026-11-27. Original geometric shapes and bitmap lettering; no third-party photos, logos, diagrams or reference images. Conceptual illustration of a proposal, not a real vehicle test."
+  },
+  {
+    "slug": "dot-data-gumi-kola-ot-sasht",
+    "src": "/images/editorial/tire-date-code.png",
+    "alt": "Авторска схема за разчитане на примерен код 3422 върху гума: 34-та седмица на 2022 година.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска схема, създадена с помощта на AI. Кодът 3422 е условен пример, а не снимка или оценка на реална гума.",
+    "createdAt": "2026-11-30",
+    "provenance": "Original AI-assisted editorial diagram drawn programmatically for Koli ot Amerika on 2026-11-30. Original geometric shapes and bitmap lettering; no third-party photos, logos or reference images. Date code 3422 is an illustrative example, not a real tire inspection."
   }
 ]
