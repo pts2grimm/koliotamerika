@@ -218,5 +218,15 @@
     "caption": "Авторска схема, създадена с помощта на AI. Кодът 3422 е условен пример, а не снимка или оценка на реална гума.",
     "createdAt": "2026-11-30",
     "provenance": "Original AI-assisted editorial diagram drawn programmatically for Koli ot Amerika on 2026-11-30. Original geometric shapes and bitmap lettering; no third-party photos, logos or reference images. Date code 3422 is an illustrative example, not a real tire inspection."
+  },
+  {
+    "slug": "honda-sensing-chelno-staklo-kalibracia",
+    "src": "/images/editorial/honda-windshield-camera-check.png",
+    "alt": "Авторска схема на челно стъкло, предна камера, мишена за калибриране и документ за проверка на ремонта.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска илюстрация, създадена с помощта на AI. Схемата е условна и не показва реален автомобил, сервизна процедура или извършена проверка.",
+    "createdAt": "2026-12-07",
+    "provenance": "Original AI-assisted editorial illustration drawn programmatically for Koli ot Amerika on 2026-12-07. Original geometric windshield, camera, abstract target and document shapes; no third-party photographs, logos or copied repair diagrams. Not a model-specific calibration procedure."
   }
 ]
