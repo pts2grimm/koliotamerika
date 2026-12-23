@@ -218,5 +218,65 @@
     "caption": "Авторска схема, създадена с помощта на AI. Кодът 3422 е условен пример, а не снимка или оценка на реална гума.",
     "createdAt": "2026-11-30",
     "provenance": "Original AI-assisted editorial diagram drawn programmatically for Koli ot Amerika on 2026-11-30. Original geometric shapes and bitmap lettering; no third-party photos, logos or reference images. Date code 3422 is an illustrative example, not a real tire inspection."
+  },
+  {
+    "slug": "vazdushni-vazglavnici-sled-udar-proverka",
+    "src": "/images/editorial/airbag-after-crash-check.png",
+    "alt": "Авторска схема за проверка на въздушни възглавници: история на автомобила, произход на частите и професионален оглед.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска схема, създадена с помощта на AI; не показва реален автомобил, извършена проверка или устройство на конкретна система.",
+    "createdAt": "2026-12-02",
+    "provenance": "Original AI-assisted editorial diagram drawn programmatically for Koli ot Amerika. No third-party photographs, logos or document scans. Conceptual symbols only."
+  },
+  {
+    "slug": "pikap-sasht-gvwr-gawr-tovaronosimost",
+    "src": "/images/editorial/pickup-payload-weight-ratings.png",
+    "alt": "Авторска схема на пикап с общо ограничение GVWR, отделни GAWR за двете оси и хора и товар като част от payload.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска схема, създадена с помощта на AI; не показва конкретен модел, действителни товарни характеристики или клиентски автомобил.",
+    "createdAt": "2026-12-04",
+    "provenance": "Original AI-assisted editorial diagram drawn programmatically for Koli ot Amerika. Generic pickup and weight-rating symbols; no third-party photos, logos or copied manufacturer labels."
+  },
+  {
+    "slug": "honda-sensing-chelno-staklo-kalibracia",
+    "src": "/images/editorial/honda-windshield-camera-check.png",
+    "alt": "Авторска схема на челно стъкло, предна камера, мишена за калибриране и документ за проверка на ремонта.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска илюстрация, създадена с помощта на AI. Схемата е условна и не показва реален автомобил, сервизна процедура или извършена проверка.",
+    "createdAt": "2026-12-07",
+    "provenance": "Original AI-assisted editorial illustration drawn programmatically for Koli ot Amerika on 2026-12-07. Original geometric windshield, camera, abstract target and document shapes; no third-party photographs, logos or copied repair diagrams. Not a model-specific calibration procedure."
+  },
+  {
+    "slug": "tpms-sveti-miga-kola-ot-sasht",
+    "src": "/images/editorial/tpms-pressure-check.png",
+    "alt": "Авторска схема: предупредителна лампа TPMS, манометър и табелка за сравнение на налягането в гумите.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска схема, създадена с помощта на AI. Символът, манометърът и табелката са условни и не представят реална проверка или предписани стойности.",
+    "createdAt": "2026-12-18",
+    "provenance": "Original AI-assisted editorial diagram drawn programmatically for Koli ot Amerika on 2026-12-18. Original geometric shapes and bitmap lettering; no third-party photos, logos or copied diagrams. Conceptual TPMS warning, gauge and vehicle placard without real pressure readings or manufacturer specifications."
+  },
+  {
+    "slug": "tesla-model-3-tovarene-platforma",
+    "src": "/images/editorial/ev-flatbed-loading-plan.png",
+    "alt": "Авторска схема на електрически седан върху транспортна платформа и списък за подготовка на получаването.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска схема, създадена с помощта на AI. Изобразява условен автомобил и платформа, без реална клиентска доставка или технически указания за укрепване.",
+    "createdAt": "2026-12-21",
+    "provenance": "Original AI-assisted editorial illustration drawn programmatically for Koli ot Amerika on 2026-12-21. Original geometric sedan, flatbed truck and checklist icons; no third-party photos, logos or copied manufacturer diagrams. Conceptual planning illustration, not a real Tesla vehicle or a rigging instruction."
+  },
+  {
+    "slug": "ford-super-duty-def-proverka",
+    "src": "/images/editorial/diesel-def-check.png",
+    "alt": "Авторска схема с туба DEF, предупредителен символ и списък за проверка преди покупка на дизелов пикап.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска схема, създадена с помощта на AI. Условна илюстрация на DEF и проверка на предупреждение; не показва реален автомобил, продукт или диагностика.",
+    "createdAt": "2026-12-23",
+    "provenance": "Original AI-assisted editorial diagram drawn programmatically for Koli ot Amerika on 2026-12-23. Original geometric shapes and bitmap lettering; no third-party photos, logos or reference images. Conceptual DEF container and warning/checklist, not a real product or vehicle inspection."
   }
 ]
