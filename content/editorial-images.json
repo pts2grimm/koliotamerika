@@ -278,5 +278,15 @@
     "caption": "Авторска схема, създадена с помощта на AI. Условна илюстрация на DEF и проверка на предупреждение; не показва реален автомобил, продукт или диагностика.",
     "createdAt": "2026-12-23",
     "provenance": "Original AI-assisted editorial diagram drawn programmatically for Koli ot Amerika on 2026-12-23. Original geometric shapes and bitmap lettering; no third-party photos, logos or reference images. Conceptual DEF container and warning/checklist, not a real product or vehicle inspection."
+  },
+  {
+    "slug": "kanada-cpic-proverka-vin-krazhba",
+    "src": "/images/editorial/canada-cpic-vin.png",
+    "alt": "Автомобил с обозначена табелка при предното стъкло и лупа, която увеличава надписа VIN.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска илюстрация, създадена с помощта на AI. Номерът и баркодът са условни. Не е показан резултат от реална справка в CPIC.",
+    "createdAt": "2026-12-25",
+    "provenance": "Original AI-assisted illustration created programmatically for Koli ot Amerika on 2026-12-25. Geometric car, magnifier and stylized VIN label without a real identifier. No external assets, police insignia, logos or screenshots."
   }
 ]
