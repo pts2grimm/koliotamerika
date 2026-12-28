@@ -270,6 +270,16 @@
     "provenance": "Original AI-assisted editorial illustration drawn programmatically for Koli ot Amerika on 2026-12-21. Original geometric sedan, flatbed truck and checklist icons; no third-party photos, logos or copied manufacturer diagrams. Conceptual planning illustration, not a real Tesla vehicle or a rigging instruction."
   },
   {
+    "slug": "copart-hail-gradushka-ogled",
+    "src": "/images/editorial/hail-damage-inspection.png",
+    "alt": "Автомобил под градушка и увеличен детайл от покрива, където отражението на линиите се изкривява над вдлъбнатина.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Оригинална илюстрация, създадена с помощта на AI. Показва условна вдлъбнатина от градушка и не представлява оглед на реален автомобил.",
+    "createdAt": "2026-12-28",
+    "provenance": "Original AI-assisted geometric illustration drawn programmatically for Koli ot Amerika on 2026-12-28. Stylized car, hail and reflected lines on a dented roof. No third-party photographs, logos or reference artwork."
+  },
+  {
     "slug": "ford-super-duty-def-proverka",
     "src": "/images/editorial/diesel-def-check.png",
     "alt": "Авторска схема с туба DEF, предупредителен символ и списък за проверка преди покупка на дизелов пикап.",
