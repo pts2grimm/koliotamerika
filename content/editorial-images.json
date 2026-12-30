@@ -260,6 +260,16 @@
     "provenance": "Original AI-assisted editorial diagram drawn programmatically for Koli ot Amerika on 2026-12-18. Original geometric shapes and bitmap lettering; no third-party photos, logos or copied diagrams. Conceptual TPMS warning, gauge and vehicle placard without real pressure readings or manufacturer specifications."
   },
   {
+    "slug": "mazda-cx-5-awd-smyana-edna-guma",
+    "src": "/images/editorial/awd-tire-depth.png",
+    "alt": "Автомобил с две отбелязани колела и примерни измервания на дълбочината на грайфера от 6/32 и 9/32 инча.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска схема, създадена с помощта на AI. Стойностите са пример за сравнение, без да посочват допустима разлика или резултат от оглед на реален автомобил.",
+    "createdAt": "2026-12-30",
+    "provenance": "Original AI-assisted diagram drawn programmatically for Koli ot Amerika on 2026-12-30. Generic vehicle, tread profiles and custom numerals. No third-party photographs, logos or reference artwork."
+  },
+  {
     "slug": "tesla-model-3-tovarene-platforma",
     "src": "/images/editorial/ev-flatbed-loading-plan.png",
     "alt": "Авторска схема на електрически седан върху транспортна платформа и списък за подготовка на получаването.",
