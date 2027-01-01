@@ -250,6 +250,16 @@
     "provenance": "Original AI-assisted editorial illustration drawn programmatically for Koli ot Amerika on 2026-12-07. Original geometric windshield, camera, abstract target and document shapes; no third-party photographs, logos or copied repair diagrams. Not a model-specific calibration procedure."
   },
   {
+    "slug": "iznos-kola-sasht-72-chasa-po-more",
+    "src": "/images/editorial/export-deadline.png",
+    "alt": "Автомобил на кея пред контейнеровоз и часовник, който показва срока от 72 часа преди износа.",
+    "width": 1200,
+    "height": 800,
+    "caption": "Авторска илюстрация, създадена с помощта на AI. 72 часа е минималният срок за представяне на колата и документите пред митницата преди износ по море.",
+    "createdAt": "2027-01-01",
+    "provenance": "Original AI-assisted editorial illustration drawn programmatically for Koli ot Amerika on 2027-01-01. Geometric car, dock, crane, container ship and timer. No third-party images, fonts or logos."
+  },
+  {
     "slug": "tpms-sveti-miga-kola-ot-sasht",
     "src": "/images/editorial/tpms-pressure-check.png",
     "alt": "Авторска схема: предупредителна лампа TPMS, манометър и табелка за сравнение на налягането в гумите.",
